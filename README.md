@@ -1,6 +1,32 @@
+<p align="center">
+  <img src="assets/PRISM.png" alt="PRISM Logo" width="400">
+</p>
+
 # PRISM: Pipeline for Robust Image Similarity Metrics
 
-PRISM (Pipeline for Robust Image Similarity Metrics) is a comprehensive Python evaluation pipeline for comparing generated images against original reference images to assess the quality and realism of image-to-image translation or weather synthesis models.
+[![Project Page](https://img.shields.io/badge/Project-AWARE-blue)](https://aware.github.io)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+## Citation
+
+If you use this code in your research, please cite:
+
+```bibtex
+@article{AWARE2026,
+  title     = {TODO: Paper Title},
+  author    = {TODO: Authors},
+  journal   = {IEEE Access},
+  year      = {2026},
+  doi       = {TODO: DOI}
+}
+```
+
+## Overview
+
+PRISM (Pipeline for Robust Image Similarity Metrics) is a comprehensive Python evaluation pipeline for comparing generated images against original reference images to assess the quality and realism of image-to-image translation or weather synthesis models. This repository is part of the [AWARE project](https://aware.github.io).
+
+**Related Repositories:**
+- [PROVE](https://github.com/carhartt21/PROVE) - Downstream semantic segmentation training and evaluation pipeline
 
 ## Features
 
@@ -43,6 +69,26 @@ PRISM (Pipeline for Robust Image Similarity Metrics) is a comprehensive Python e
    ```bash
    python evaluate_generation.py --help
    ```
+
+## Repository Structure
+
+```
+PRISM/
+├── evaluate_generation.py    # Main evaluation script
+├── semantic_consistency.py   # Semantic segmentation evaluation
+├── config_paths.py           # Path configuration
+├── setup.py                  # Package setup
+├── metrics/                  # Metric implementations
+│   ├── fid.py               # Fréchet Inception Distance
+│   ├── ssim_metric.py       # Structural Similarity
+│   ├── lpips_metric.py      # Learned Perceptual Similarity
+│   └── psnr.py              # Peak Signal-to-Noise Ratio
+├── utils/                    # Utility functions
+├── helper/                   # Manifest generation helpers
+├── configs/                  # Configuration files
+├── scripts/                  # Batch processing scripts
+└── tests/                    # Unit tests
+```
 
 ## Quick Start
 
